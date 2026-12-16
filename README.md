@@ -4,6 +4,6 @@
   <a href="https://br.linkedin.com/in/pedrobezerradev">LinkedIn</a>
 </p>
 
-- Senior Backend Engineer at [GFT Technologies](https://www.gft.com/), building financial-sector systems (Sicredi, Bradesco, FGC)
+- Senior Backend Engineer at [GFT Technologies](https://www.gft.com/), building financial-sector systems
 - 10+ years with **Java and Kotlin**, **Spring Boot**, **Kafka**, microservices and event-driven architecture
-- Currently deepening my knowledge of **Cloud**
+- Currently deepening my knowledge of **IA**
