@@ -4,7 +4,6 @@
   <a href="https://br.linkedin.com/in/pedrobezerradev">LinkedIn</a>
 </p>
 
-
-- I’m currently working at [Atos](https://atos.net/en/)
-- I’m currently learning more about **Cloud**
-- Skills: **Java, SpringBoot and Oracle**
+- Senior Backend Engineer at [GFT Technologies](https://www.gft.com/), building financial-sector systems (Sicredi, Bradesco, FGC)
+- 10+ years with **Java and Kotlin**, **Spring Boot**, **Kafka**, microservices and event-driven architecture
+- Currently deepening my knowledge of **Cloud**
