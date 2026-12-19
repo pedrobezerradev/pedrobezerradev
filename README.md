@@ -1,9 +1,12 @@
-<h2 align="center">👋 Hello! I'm Pedro.</h2>
-<p align="center">
-  <a href="https://pedrobezerra.dev/">Resume</a> •
-  <a href="https://br.linkedin.com/in/pedrobezerradev">LinkedIn</a>
-</p>
+<div align="center">
 
-- Senior Backend Engineer at [GFT Technologies](https://www.gft.com/), building financial-sector systems
-- 10+ years with **Java and Kotlin**, **Spring Boot**, **Kafka**, microservices and event-driven architecture
-- Currently deepening my knowledge of **IA**
+# Pedro Bezerra
+
+**Senior Backend Engineer**
+
+Java · Kotlin · Spring Boot · Kafka
+Financial systems · Microservices · Event-driven
+
+[Resume](https://pedrobezerra.dev/) · [LinkedIn](https://br.linkedin.com/in/pedrobezerradev)
+
+</div>
